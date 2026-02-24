@@ -1,0 +1,133 @@
+[debug] [2025-11-27T11:54:22.438Z] ----------------------------------------------------------------------
+[debug] [2025-11-27T11:54:22.444Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\aluno\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2025-11-27T11:54:22.445Z] CLI Version:   14.26.0
+[debug] [2025-11-27T11:54:22.445Z] Platform:      win32
+[debug] [2025-11-27T11:54:22.446Z] Node Version:  v22.20.0
+[debug] [2025-11-27T11:54:22.446Z] Time:          Thu Nov 27 2025 08:54:22 GMT-0300 (Horário Padrão de Brasília)
+[debug] [2025-11-27T11:54:22.446Z] ----------------------------------------------------------------------
+[debug] 
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  T:\INFO06MT\felpo\fe\provapratica
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] 
+[info] i  If you want to create a project in a Google Cloud organization or folder, please use "firebase projects:create" instead, and return to this command when you've created the project. 
+[debug] [2025-11-27T11:54:35.184Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-27T11:54:35.185Z] > authorizing via signed-in user (felpodograu@gmail.com)
+[debug] [2025-11-27T11:54:48.851Z] Checked if tokens are valid: true, expires at: 1764247930825
+[debug] [2025-11-27T11:54:48.852Z] Checked if tokens are valid: true, expires at: 1764247930825
+[debug] [2025-11-27T11:54:48.857Z] >>> [apiv2][query] POST https://firebase.googleapis.com/v1/projects:checkProjectId [none]
+[debug] [2025-11-27T11:54:48.861Z] >>> [apiv2][body] POST https://firebase.googleapis.com/v1/projects:checkProjectId {"proposedId":"slepnoflep"}
+[debug] [2025-11-27T11:54:49.600Z] <<< [apiv2][status] POST https://firebase.googleapis.com/v1/projects:checkProjectId 200
+[debug] [2025-11-27T11:54:49.601Z] <<< [apiv2][body] POST https://firebase.googleapis.com/v1/projects:checkProjectId {"projectIdStatus":"PROJECT_ID_UNAVAILABLE","suggestedProjectId":"slepnoflep-6b264"}
+[debug] [2025-11-27T11:55:14.483Z] Checked if tokens are valid: true, expires at: 1764247930825
+[debug] [2025-11-27T11:55:14.484Z] Checked if tokens are valid: true, expires at: 1764247930825
+[debug] [2025-11-27T11:55:14.486Z] >>> [apiv2][query] POST https://firebase.googleapis.com/v1/projects:checkProjectId [none]
+[debug] [2025-11-27T11:55:14.486Z] >>> [apiv2][body] POST https://firebase.googleapis.com/v1/projects:checkProjectId {"proposedId":"testetesteteste"}
+[debug] [2025-11-27T11:55:15.103Z] <<< [apiv2][status] POST https://firebase.googleapis.com/v1/projects:checkProjectId 200
+[debug] [2025-11-27T11:55:15.103Z] <<< [apiv2][body] POST https://firebase.googleapis.com/v1/projects:checkProjectId {"projectIdStatus":"PROJECT_ID_UNAVAILABLE","suggestedProjectId":"testetesteteste-51df6"}
+[debug] [2025-11-27T11:55:27.077Z] Checked if tokens are valid: true, expires at: 1764247930825
+[debug] [2025-11-27T11:55:27.077Z] Checked if tokens are valid: true, expires at: 1764247930825
+[debug] [2025-11-27T11:55:27.079Z] >>> [apiv2][query] POST https://firebase.googleapis.com/v1/projects:checkProjectId [none]
+[debug] [2025-11-27T11:55:27.079Z] >>> [apiv2][body] POST https://firebase.googleapis.com/v1/projects:checkProjectId {"proposedId":"testetesteteste-1234"}
+[debug] [2025-11-27T11:55:27.475Z] <<< [apiv2][status] POST https://firebase.googleapis.com/v1/projects:checkProjectId 200
+[debug] [2025-11-27T11:55:27.477Z] <<< [apiv2][body] POST https://firebase.googleapis.com/v1/projects:checkProjectId {"projectIdStatus":"PROJECT_ID_AVAILABLE","suggestedProjectId":"testetesteteste-1234"}
+[debug] [2025-11-27T11:55:32.864Z] Checked if tokens are valid: true, expires at: 1764247930825
+[debug] [2025-11-27T11:55:32.864Z] Checked if tokens are valid: true, expires at: 1764247930825
+[debug] [2025-11-27T11:55:32.865Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects [none]
+[debug] [2025-11-27T11:55:32.865Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects {"projectId":"testetesteteste-1234","name":"testetesteteste-1234"}
+[debug] [2025-11-27T11:55:34.030Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects 200
+[debug] [2025-11-27T11:55:34.031Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects {"name":"operations/create_project.global.5294136429538775963"}
+[debug] [2025-11-27T11:55:34.033Z] Checked if tokens are valid: true, expires at: 1764247930825
+[debug] [2025-11-27T11:55:34.033Z] Checked if tokens are valid: true, expires at: 1764247930825
+[debug] [2025-11-27T11:55:34.034Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/operations/create_project.global.5294136429538775963 [none]
+[debug] [2025-11-27T11:55:34.846Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/operations/create_project.global.5294136429538775963 200
+[debug] [2025-11-27T11:55:34.847Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/operations/create_project.global.5294136429538775963 {"name":"operations/create_project.global.5294136429538775963","metadata":{"@type":"type.googleapis.com/google.cloudresourcemanager.v1.ProjectCreationStatus","ready":true},"done":true,"error":{"code":9,"message":"Callers must accept Terms of Service","details":[{"@type":"type.googleapis.com/google.rpc.PreconditionFailure","violations":[{"type":"TOS","subject":"cloud","description":"Callers must accept Terms of Service"}]}]}}
+[debug] [2025-11-27T11:55:35.035Z] FirebaseError: Callers must accept Terms of Service
+    at OperationPoller.poll (C:\Users\aluno\AppData\Roaming\npm\node_modules\firebase-tools\lib\operation-poller.js:24:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async createCloudProject (C:\Users\aluno\AppData\Roaming\npm\node_modules\firebase-tools\lib\management\projects.js:227:29)
+    at async createFirebaseProjectAndLog (C:\Users\aluno\AppData\Roaming\npm\node_modules\firebase-tools\lib\management\projects.js:87:9)
+    at async Object.doSetup (C:\Users\aluno\AppData\Roaming\npm\node_modules\firebase-tools\lib\init\features\project.js:65:24)
+    at async init (C:\Users\aluno\AppData\Roaming\npm\node_modules\firebase-tools\lib\init\index.js:77:13)
+    at async Command.initAction [as actionFn] (C:\Users\aluno\AppData\Roaming\npm\node_modules\firebase-tools\lib\commands\init.js:217:5)
+[error] 
+[error] Error: Failed to create project. See firebase-debug.log for more info.
+[debug] [2025-11-27T12:31:34.982Z] ----------------------------------------------------------------------
+[debug] [2025-11-27T12:31:34.988Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\aluno\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2025-11-27T12:31:34.989Z] CLI Version:   14.26.0
+[debug] [2025-11-27T12:31:34.990Z] Platform:      win32
+[debug] [2025-11-27T12:31:34.990Z] Node Version:  v22.20.0
+[debug] [2025-11-27T12:31:34.991Z] Time:          Thu Nov 27 2025 09:31:34 GMT-0300 (Horário Padrão de Brasília)
+[debug] [2025-11-27T12:31:34.992Z] ----------------------------------------------------------------------
+[debug] 
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  T:\INFO06MT\felpo\fe\provapratica
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] 
+[info] i  If you want to create a project in a Google Cloud organization or folder, please use "firebase projects:create" instead, and return to this command when you've created the project. 
+[debug] [2025-11-27T12:41:54.291Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-27T12:41:54.292Z] > authorizing via signed-in user (felpodograu@gmail.com)
+[debug] [2025-11-27T12:42:12.468Z] Checked if tokens are valid: false, expires at: 1764247930825
+[debug] [2025-11-27T12:42:12.468Z] Checked if tokens are valid: false, expires at: 1764247930825
+[debug] [2025-11-27T12:42:12.469Z] > refreshing access token with scopes: []
+[debug] [2025-11-27T12:42:12.484Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-27T12:42:12.484Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-27T12:42:12.737Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-27T12:42:12.738Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-27T12:42:12.770Z] >>> [apiv2][query] POST https://firebase.googleapis.com/v1/projects:checkProjectId [none]
+[debug] [2025-11-27T12:42:12.770Z] >>> [apiv2][body] POST https://firebase.googleapis.com/v1/projects:checkProjectId {"proposedId":"teste-teste-12345"}
+[debug] [2025-11-27T12:42:13.433Z] <<< [apiv2][status] POST https://firebase.googleapis.com/v1/projects:checkProjectId 200
+[debug] [2025-11-27T12:42:13.434Z] <<< [apiv2][body] POST https://firebase.googleapis.com/v1/projects:checkProjectId {"projectIdStatus":"PROJECT_ID_UNAVAILABLE","suggestedProjectId":"teste-teste-12345-cf200"}
+[debug] [2025-11-27T12:42:25.219Z] Checked if tokens are valid: true, expires at: 1764250931738
+[debug] [2025-11-27T12:42:25.220Z] Checked if tokens are valid: true, expires at: 1764250931738
+[debug] [2025-11-27T12:42:25.223Z] >>> [apiv2][query] POST https://firebase.googleapis.com/v1/projects:checkProjectId [none]
+[debug] [2025-11-27T12:42:25.224Z] >>> [apiv2][body] POST https://firebase.googleapis.com/v1/projects:checkProjectId {"proposedId":"teste-teste-434-cf"}
+[debug] [2025-11-27T12:42:25.624Z] <<< [apiv2][status] POST https://firebase.googleapis.com/v1/projects:checkProjectId 200
+[debug] [2025-11-27T12:42:25.624Z] <<< [apiv2][body] POST https://firebase.googleapis.com/v1/projects:checkProjectId {"projectIdStatus":"PROJECT_ID_AVAILABLE","suggestedProjectId":"teste-teste-434-cf"}
+[debug] [2025-11-27T12:42:29.584Z] Checked if tokens are valid: true, expires at: 1764250931738
+[debug] [2025-11-27T12:42:29.585Z] Checked if tokens are valid: true, expires at: 1764250931738
+[debug] [2025-11-27T12:42:29.585Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects [none]
+[debug] [2025-11-27T12:42:29.586Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects {"projectId":"teste-teste-434-cf","name":"teste-teste-434-cf"}
+[debug] [2025-11-27T12:42:30.652Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects 200
+[debug] [2025-11-27T12:42:30.652Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects {"name":"operations/create_project.global.8603912739919443374"}
+[debug] [2025-11-27T12:42:30.654Z] Checked if tokens are valid: true, expires at: 1764250931738
+[debug] [2025-11-27T12:42:30.654Z] Checked if tokens are valid: true, expires at: 1764250931738
+[debug] [2025-11-27T12:42:30.655Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/operations/create_project.global.8603912739919443374 [none]
+[debug] [2025-11-27T12:42:31.437Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/operations/create_project.global.8603912739919443374 200
+[debug] [2025-11-27T12:42:31.438Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/operations/create_project.global.8603912739919443374 {"name":"operations/create_project.global.8603912739919443374","metadata":{"@type":"type.googleapis.com/google.cloudresourcemanager.v1.ProjectCreationStatus","ready":true},"done":true,"error":{"code":9,"message":"Callers must accept Terms of Service","details":[{"@type":"type.googleapis.com/google.rpc.PreconditionFailure","violations":[{"type":"TOS","subject":"cloud","description":"Callers must accept Terms of Service"}]}]}}
+[debug] [2025-11-27T12:42:31.687Z] FirebaseError: Callers must accept Terms of Service
+    at OperationPoller.poll (C:\Users\aluno\AppData\Roaming\npm\node_modules\firebase-tools\lib\operation-poller.js:24:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async createCloudProject (C:\Users\aluno\AppData\Roaming\npm\node_modules\firebase-tools\lib\management\projects.js:227:29)
+    at async createFirebaseProjectAndLog (C:\Users\aluno\AppData\Roaming\npm\node_modules\firebase-tools\lib\management\projects.js:87:9)
+    at async Object.doSetup (C:\Users\aluno\AppData\Roaming\npm\node_modules\firebase-tools\lib\init\features\project.js:65:24)
+    at async init (C:\Users\aluno\AppData\Roaming\npm\node_modules\firebase-tools\lib\init\index.js:77:13)
+    at async Command.initAction [as actionFn] (C:\Users\aluno\AppData\Roaming\npm\node_modules\firebase-tools\lib\commands\init.js:217:5)
+[error] 
+[error] Error: Failed to create project. See firebase-debug.log for more info.

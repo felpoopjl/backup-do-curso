@@ -1,0 +1,38 @@
+
+.linha1{background-color: rgb(255, 255, 255);
+    width: 40%;
+    height: 40%;
+    margin-top: 15%;
+    margin-left: 20%;
+    margin-right: 30%;
+    border: solid 2px;
+    border-radius: 20%;
+    border-color: black;
+}
+.linha2{background-color: rgb(255, 255, 255);
+    width: 20%;
+    height: 40%;
+    margin-top: 3%;
+    margin-left: 20%;
+    margin-right: 30%;
+    border: solid 2px;
+    border-radius: 20%;
+    border-color: black;
+}
+.quadrado{
+    background-color: rgb(255, 255, 255);
+    width: 100px;
+    height: 100px;
+    margin-top: 5%;
+    margin-left: 20%;
+    margin-right: 30%;
+    border: solid 2px;
+    border-radius: 20%;
+    border-color: black;
+}
+.container{
+    display: flex;
+    gap:10px;
+    justify-content: center;
+
+}

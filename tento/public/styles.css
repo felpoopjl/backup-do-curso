@@ -1,0 +1,240 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    width: 100dvw;
+    height: 100dvh;
+    overflow: hidden;
+    position: relative;
+    background-image:
+        radial-gradient(
+            circle at center,
+             rgb(23, 91, 147),
+              rgb(25, 78, 123),
+             rgb(13, 38, 85),
+             rgb(1, 17, 37)
+    );
+    box-shadow: inset 0 0 10 10 #00081cdd ;
+    perspective:1400px;
+    perspective-origin:  center;
+}
+
+body::after{
+    content: "";
+    position: absolute;
+    width: 100dvw;
+    height: 100dvh;
+    overflow: hidden;
+    background-image: url("../public/assets/texture/minecraft\ cave2.png");
+    background-size: cover;
+   filter: brightness(100%) opacity(100%);
+}
+
+.tento{
+        transform-style: preserve-3d;
+        perspective: 1400px;
+        perspective-origin:  center;
+        position: absolute;
+        width: 100px;
+        height: 100px;
+        top: 50%;
+        z-index: 99999;
+}
+
+.tento:hover{
+    cursor: pointer;
+}
+
+
+.tento.player1{
+    left: 20%;
+    transform: translateZ(300px) translateY(-50%) rotateX(30deg) rotateZ(5deg);
+    animation: giro1-player1 1s forwards;
+}
+
+.tento.player2{
+    right: 20%;
+     transform: translateZ(300px) translateY(-50%) rotateX(30deg) rotateZ(-5deg);
+}
+
+.tento > div {
+    width: 100px;
+    height: 100px;
+    border: solid rgb(37, 145, 187) 1px;
+    position: absolute;
+    transform-style: preserve-3d;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgb(23, 164, 182);
+    font-size: 5rem;
+    font-weight: bold;
+    box-shadow: inset 0 0 1px 1px rgba(52, 150, 153, 0.956);
+    font-family: sans-serif;
+    background-image: url('../public/assets/texture/diamond\ block\ -\ item\ -\ Block\ Texture.jpg');
+    background-size: 100%;
+
+}
+.tento .bottom{
+    bottom: -50%;
+    transform: rotateX(-90deg);
+}
+.tento .left{
+    left: -50%;
+    transform: rotateY(90deg);
+}
+.tento .right{
+    right: -50%;
+    transform:  rotateY(-90deg);
+}
+.tento .back{
+    transform: translateZ(-50px);
+}
+.tento .front{
+      transform: translateZ(50px);
+}
+.tento .top {
+       transform:  rotateX(-90deg) translateZ(-50px);
+}
+
+.tento .shadow{
+    width: 100px;
+    height: 100px;
+    box-shadow: 0 0 5px 2px rgba(12, 1, 1, 0.904);
+    position: absolute;
+    bottom: -50%;
+    background-image: none;
+    filter: blur(3px);
+    background-color: rgba(26, 2, 2, 0.5);
+    border: none;
+    transform: translateY(-45%) translateZ(-50px);
+
+}
+.tento.giro1{
+    animation: giro1  1s forwards
+}
+
+.tento.rotate-right{
+     animation: rotate-right  1s alternate
+}
+
+.tento.rotate-left{
+     animation: rotate-left  1s alternate
+}
+
+.truco-logo{
+  position: absolute;
+  top: 50%;
+  left: 37%;
+  transform:  translate(-50%, -50%);
+  width: 300px;
+  opacity: .4;
+  transform-style: preserve-3d;
+  z-index: 99999;
+}
+
+.truco-logo.trucar{
+    animation:  truco 1s forwards;
+}
+
+.btn-truco {
+    width: 80px;
+    height: 80px;
+    font-size: 2em;
+    font-weight: bold;
+    border-radius: 50%;
+    position: absolute;
+    left: 50%;
+    top: 75%;
+    cursor: pointer;
+    transform: translate(-50%, -50%);
+    z-index: 99999;
+    transition: all ease-in-out 300ms;
+    border: 1px solid #15479d;
+    color: #e7f5ff;
+    box-shadow: 0 3px 6px 5px rgba(1, 12, 34, 0.789);
+    background-image: linear-gradient(15deg, rgb(1, 10, 28), rgb(16, 57, 103));
+}
+
+.btn-truco:hover{
+   box-shadow: 0 3px 8px 5px rgba(5, 34, 90, 0.789);
+   scale: 1.1;
+}
+
+.btn-truco.trucado{
+       background-image:
+       linear-gradient(
+            15deg,
+             rgb(108, 148, 230),
+             rgb(10, 105, 214),
+             rgb(1, 10, 28),
+             rgb(16, 57, 103)
+             );
+    animation: trucado infinite 1s linear;
+}
+
+@keyframes trucado {
+    0%{
+    }
+    100%{
+    }
+}
+
+@keyframes giro1-player1 {
+    from {
+            transform: translateZ(300px) translateY(-50%) rotateX(30deg) rotateZ(5deg);
+    }
+
+    to{
+            transform: translateZ(300px) translateY(-50%) rotateX(30deg) rotateZ(1deg) rotateY(100deg);
+    }
+}
+
+@keyframes rotate-right {
+    0%{
+         transform: translateZ(300px) translateY(50%) rotateX(30deg) rotateZ(5deg);
+    }
+
+   50%{
+     transform: translateZ(600px)   translateX(50%) rotateX(30deg) rotateZ(360deg);
+    }
+
+    100%{
+    
+        transform: translateZ(300px) translateY(-50%) rotateX(30deg) rotateZ(5deg);
+    }
+}
+
+@keyframes rotate-left {
+     0%{
+         transform: translateZ(300px) translateY(50%) rotateX(30deg) rotateZ(5deg);
+    }
+   
+    50%{
+     transform: translateZ(600px)   translateX(-50%) rotateX(30deg) rotateZ(-360deg);
+    }
+    
+    100%{
+        transform: translateZ(300px) translateY(-50%) rotateX(30deg) rotateZ(5deg);
+    }
+}
+
+
+@keyframes truco {
+    0%{
+    }
+
+    50%{
+        z-index: 99999;
+         opacity: 1;
+        transform: translateZ(500px) translate(-50%,-50% );
+    }
+
+    100%{
+        transform: translateZ(100px) translate(-50%,-50% );
+         opacity: 1;
+    }
+}

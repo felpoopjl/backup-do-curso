@@ -1,0 +1,55 @@
+*{
+  padding: 0%;
+  margin: 0%;
+  box-sizing: border-box;
+  text-decoration: none;
+}
+body{
+    width: 100vw;
+    height: 100vh;
+}
+.container{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 15px;
+    justify-content: space-around;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.bola{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background-color: black;
+}
+.texto{
+    color: black;
+    font-size: larger;
+    align-self: flex-start;
+    cursor: pointer;
+}
+.texto1{
+    color: black;
+    font-size: larger;
+}
+.texto2{
+    color: black;
+    font-size: small;
+}
+.texto3{
+    color: black;
+    font-size: larger;
+    padding-left: 5%;
+}
+.texto4{
+    color: black;
+    align-self: flex-start;
+    cursor: pointer;
+    padding-left:10%;
+}
+.texto5{
+    color: black;
+    align-self: flex-start;
+    cursor: pointer;
+    padding-left: 10%;
+}

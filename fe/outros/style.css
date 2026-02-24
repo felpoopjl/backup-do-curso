@@ -1,0 +1,44 @@
+*{
+  padding: 0%;  
+  margin: 0%; 
+  box-sizing: border-box; 
+}
+.body{
+
+
+
+}
+.view{
+    width:100% ;
+    height:100% ;
+}
+.square{
+    width: 100px;
+    height: 100px;
+    background-color: aquamarine;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    .square svg{
+        fill: black;
+
+    }
+}
+.animation-button{
+    padding:0.25rem 1rem ;
+    background-color: blueviolet;
+    border:solid 1.5px blue ;
+    display: flex;
+    align-items: center;
+    width: 250px;
+    font-size: 2rem;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    justify-content: space-around;
+    border-radius: 20px
+    
+}
+.animation-button svg{
+    width: 4rem;
+}

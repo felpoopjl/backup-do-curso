@@ -1,0 +1,181 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+}
+.descriçao{
+    height: auto;
+    width: 100%;
+    text-align: center;
+}
+.container1{
+    width: 100%;
+    height: 100%;
+    border: solid 2rem rgb(255, 213, 178);
+    background-color: rgb(255, 204, 133);
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    overflow: hidden;
+}
+.header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+    height: auto;
+}
+.listras{
+    width: 2rem;
+    height: 2rem;
+    cursor: pointer;
+    background-color: white;
+    border-radius: 15%;
+}
+.coraçao{
+    width: 2rem;
+    height: 2rem;
+    cursor: pointer;
+    background-color: white;
+    border-radius: 15%;
+}
+.container2{
+    margin-top: 2%;
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+    overflow: hidden;
+}
+.calorias{
+    text-align: center;
+    width: 50px;
+    height: auto;
+    font-size: 15px;
+    font-weight: bold;
+    background-color: white;
+    border-radius: 10px;
+}
+.tempo{
+    text-align: center;
+    width: 50px;
+    height: auto;
+    font-size: 15px;
+    font-weight: bold;
+    background-color: white;
+    border-radius: 10px;
+}
+.pessoas{
+    text-align: center;
+    width: 50px;
+    height: auto;
+    font-size: 15px;
+    font-weight: bold;
+    background-color: white;
+    border-radius: 10px;
+}
+.pizza.img{
+    width: 300px;
+    height: 300px;
+    align-self: center;
+    justify-self: center;
+}
+.pizza{
+    display: flex;
+    width: 100%;
+    height: auto;
+    align-content: center;
+    justify-content: center;
+}
+.carrinho{
+    width: 170px;
+    height: 40px;
+    text-align: center;
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+    background-color: red;
+    border: solid 2px white;
+    border-radius: 15%;
+    color: white;
+    cursor: pointer;
+}
+.cart{
+    width: 50%;
+    height: 50%;
+}
+.container3{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+.nomepizza{
+    align-self: center;
+    font-weight: bold;
+    font-size: x-large;
+    margin-bottom: 10px;
+}
+.menos{
+    width: 50px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 40px;
+    display: flex;
+    flex-direction: row;
+    background-color: rgb(255, 183, 0);
+    border: solid 2px white;
+    border-radius: 15%;
+    color: white;
+    cursor: pointer;
+    font-size: xx-large;
+}
+.quantia{
+   width: 50px;
+   justify-content: center;
+   align-items: center;
+    text-align: center;
+    height: 40px;
+    display: flex;
+    flex-direction: row;
+    border-radius: 15%;
+    color: rgb(0, 0, 0);
+    cursor: pointer;
+}
+.mais{
+   width: 50px;
+    text-align: center;
+    justify-content: center;
+    align-items : center;
+    height: 40px;
+    display: flex;
+    flex-direction: row;
+    background-color: rgb(255, 183, 0);
+    border: solid 2px white;
+    border-radius: 15%;
+    color: white;
+    cursor: pointer;
+}
+.container4{
+    display: flex;
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-evenly;
+    margin-top: 5%;
+}
+.items{
+    width: 160px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
